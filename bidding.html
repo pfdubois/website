@@ -4,43 +4,35 @@
 <body><header><div class="wrap top"><a class="brand" href="index.html"><img src="images/pcartoon.jpg" alt="">Paul F. Dubois</a><nav><a href="index.html">Home</a><a href="https://pfdubois.github.io/BridgeBidding/index.html" target="_blank" rel="noopener">Bridge Book</a><a href="bidding.html" aria-current="page">Videos</a><a href="biography.html">Biography</a><a href="contact.html">Contact</a></nav></div></header>
 <div class="wrap"><main>
 <h1>Videos</h1>
-<p>Short video lessons on bridge bidding, a few minutes each. Every video covers one convention or bidding topic. Click a title to play it.</p>
+<p>Short video lessons on bridge bidding, a few minutes each. Every video covers one convention or bidding topic.</p>
+<p>Click a category name to see that group of videos. Click a title to play that video.</p>
 <p>For the full story on each topic, see my free book, <a href="https://pfdubois.github.io/BridgeBidding/index.html" target="_blank" rel="noopener">Bridge Bidding</a>.</p>
 
-<!-- To add a video: copy one <tr> row, put it where it belongs, and change data-video (the file name without .mp4), the title, the description and the length. -->
-<table class="vlist">
-<thead><tr><th>Lesson</th><th class="len">Length</th></tr></thead>
-<tbody>
-<tr data-video="unusual-vs-unusual"><td><a href="#">Unusual versus Unusual</a><div class="desc">When they show two known suits, cue-bid the lower of theirs for the lower of ours and the upper for the upper.</div></td><td class="len">2:31</td></tr>
-<tr data-video="minor-relay"><td><a href="#">Minor Relay</a><div class="desc">Over partner's 1NT, 2♠ forces 3♣ so a weak hand with a long minor can play there, or start a minor slam try.</div></td><td class="len">2:42</td></tr>
-<tr data-video="two-way-new-minor-forcing"><td><a href="#">Two-Way New Minor Forcing</a><div class="desc">After 1m – 1M – 1NT, responder's 2♣ and 2♦ show both strength and major-suit holdings.</div></td><td class="len">2:39</td></tr>
-<tr data-video="lebensohl-weak-twos"><td><a href="#">Lebensohl Over Weak Twos</a><div class="desc">After partner doubles their weak two, the two no trump relay lets you show a weak hand or a positive one.</div></td><td class="len">2:48</td></tr>
-<tr data-video="interference-after-major-transfer"><td><a href="#">Interference After a Major Transfer</a><div class="desc">When they double or overcall partner's transfer after 1NT, opener's bid shows how well he fits and how strong he is.</div></td><td class="len">2:41</td></tr>
-</tbody>
-</table>
+<div class="legend"><span class="lbl">Difficulty:</span>
+<span><i class="sw-basic" aria-hidden="true"></i>Basic</span>
+<span><i class="sw-2" aria-hidden="true"></i>Level 2</span>
+<span><i class="sw-3" aria-hidden="true"></i>Level 3</span>
+<span><i class="sw-4" aria-hidden="true"></i>Level 4</span></div>
 
-<dialog id="player"><div class="pbar"><span id="ptitle"></span><button id="pclose" aria-label="Close">✕</button></div><video id="pvideo" controls playsinline preload="none"></video></dialog>
+<!-- To add a video: add a list item here and a row on the category page. Use data-video / the hash equal to the file name without .mp4. -->
+<h2><a href="1n-responses.html">1N Responses</a></h2>
+<ul class="vtitles">
+<li><a class="level-basic" href="1n-responses.html#minor-relay">Minor Relay</a><span class="level"> (Basic)</span></li>
+<li><a class="level-2" href="1n-responses.html#interference-after-major-transfer">Interference After a Major Transfer</a><span class="level"> (Level 2)</span></li>
+<li><a class="level-3" href="1n-responses.html#four-way-transfers">Four-Way Transfers</a><span class="level"> (Level 3)</span></li>
+</ul>
+
+<h2><a href="defensive-conventions.html">Defensive Conventions</a></h2>
+<ul class="vtitles">
+<li><a class="level-2" href="defensive-conventions.html#lebensohl-weak-twos">Lebensohl Over Weak Twos</a><span class="level"> (Level 2)</span></li>
+<li><a class="level-3" href="defensive-conventions.html#unusual-vs-unusual">Unusual versus Unusual</a><span class="level"> (Level 3)</span></li>
+</ul>
+
+<h2><a href="checkback.html">Checkback</a></h2>
+<ul class="vtitles">
+<li><a class="level-3" href="checkback.html#two-way-new-minor-forcing">Two-Way New Minor Forcing</a><span class="level"> (Level 3)</span></li>
+</ul>
+
 </main><footer>Copyright &copy; 2026 Paul F. Dubois - All Rights Reserved.</footer></div>
-<script>
-// Where the video files live. Change this one line if they move (e.g. to a GitHub Release).
-var VIDEO_BASE = "https://pfdubois.github.io/bidding-videos/";
-var dlg = document.getElementById("player"), vid = document.getElementById("pvideo");
-document.querySelectorAll("tr[data-video]").forEach(function (row) {
-  var name = row.getAttribute("data-video"), a = row.querySelector("a");
-  a.href = VIDEO_BASE + name + ".mp4";
-  a.addEventListener("click", function (e) {
-    if (!dlg.showModal) return;           // very old browser: just open the file
-    e.preventDefault();
-    document.getElementById("ptitle").textContent = a.textContent;
-    vid.poster = VIDEO_BASE + name + ".png";
-    vid.src = VIDEO_BASE + name + ".mp4";
-    dlg.showModal(); vid.play().catch(function () {});
-  });
-});
-function closePlayer() { vid.pause(); vid.removeAttribute("src"); vid.load(); dlg.close(); }
-document.getElementById("pclose").onclick = closePlayer;
-dlg.addEventListener("click", function (e) { if (e.target === dlg) closePlayer(); });
-dlg.addEventListener("cancel", function (e) { e.preventDefault(); closePlayer(); });
-</script>
 <script data-goatcounter="https://pfdubois.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body></html>
