@@ -67,14 +67,14 @@ main h2 a:hover{color:#08365e;text-decoration:underline}
 main h2 a::after{content:" ›"}
 a.level-basic{color:#14632a}
 a.level-basic:hover{color:#0d4a1e}
-a.level-2{color:#8a4100}
-a.level-2:hover{color:#6a3200}
+a.level-2{color:#a68000}
+a.level-2:hover{color:#7a5e00}
 a.level-3{color:#6b1878}
 a.level-3:hover{color:#4e1158}
 a.level-4{color:#a11a1a}
 a.level-4:hover{color:#7a1010}
 .sw-basic{background:#14632a}
-.sw-2{background:#8a4100}
+.sw-2{background:#f5c400}
 .sw-3{background:#6b1878}
 .sw-4{background:#a11a1a}
 .vlist td a.level-basic,.vlist td a.level-2,.vlist td a.level-3,.vlist td a.level-4{font-weight:bold}
