@@ -83,3 +83,9 @@ a.level-4:hover{color:#7a1010}
  .legend{gap:.35rem .9rem}
  .legend .lbl{flex:0 0 100%}
 }
+
+/* Transcript links on category pages, and transcript pages */
+.vlist td a.transcript{font-weight:normal;font-size:.85rem;font-family:Arial,Helvetica,sans-serif;text-decoration:underline;margin-left:.5em;white-space:nowrap}
+.vlist td a.transcript::before{content:none}
+.transcript-text{font-size:1rem}
+.transcript-text p{margin:.5rem 0 .9rem}
